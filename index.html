@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DV DETAILING — оклейка и&nbsp;полировка кузова в&nbsp;Красноярске</title>
+<meta name="description" content="Защита кузова полиуретаном, полировка, керамика, химчистка и&nbsp;ретрофит оптики. Рассчитайте стоимость оклейки. Красноярск, Чкалова, 27.">
+<meta name="theme-color" content="#0a0b0d">
+<link rel="icon" href="mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script defer src="pricing.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<svg class="grain" aria-hidden="true" width="100%" height="100%"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".81" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<path id="arrow" d="M5 19 19 5M6 5H19V18"/>
+<path id="chat" d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5ZM8 10h8m-8 4h5"/>
+<path id="pin" d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
+<path id="film" d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/>
+<path id="shield" d="M12 2q4 3 9 3c0 10-3 14-9 17C6 19 3 15 3 5q5 0 9-3Zm-4 10 3 3 5-6"/>
+<path id="cup" d="M6 3h12v5c0 9-12 9-12 0Zm0 2H2c0 5 2 6 5 6m11-6h4q0 6-5 6m-5 4v5m-5 1h10"/>
+</defs></svg>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top">DV DETAILING</a>
+<nav id="menu"><a href="#calc">Калькулятор</a><a href="#services">Услуги</a><a href="#cases">Работы</a><a href="#contacts">Контакты</a><button class="mobile-book" data-book>Записаться в&nbsp;бокс</button>
+</nav>
+<a class="tel" href="tel:+79339998855">+7 (933) 999-88-55</a>
+<button class="btn small" data-book>Записаться в&nbsp;бокс <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button>
+<button class="toggle" aria-expanded="false" aria-label="Меню" aria-controls="menu"><span></span><span></span></button>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="studio" aria-hidden="true">
+  <div class="car">
+    <img src="assets/images/hero-bmw.jpg" width="2200" height="3911" fetchpriority="high" alt="">
+    <div class="halo"></div>
+  </div>
+  <div class="softbox"></div>
+</div>
+<div class="wrap front">
+<div class="award"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#cup"/></svg> ЛУЧШИЙ ДЕТЕЙЛИНГ 2026 <b>•</b> 2ГИС</div>
+<h1>Защита кузова<br>полиуретаном<br>и&nbsp;глубокая коррекция<br>ЛКП в&nbsp;Красноярске</h1>
+<p>Оклеиваем зоны риска и&nbsp;кузов целиком с&nbsp;подворотом края. Возвращаем заводскую глубину цвета без&nbsp;голограмм и&nbsp;перегрева лака.</p>
+<div class="actions"><a href="#calc" class="btn primary">Рассчитать оклейку <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></a><button class="btn" data-message><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#chat"/></svg> Написать в&nbsp;Telegram / MAX</button></div>
+<div class="facts">
+<div><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#film"/></svg> <div><strong>190–210 МКМ</strong>Толщина антигравийной плёнки</div></div>
+<div><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#shield"/></svg> <div><strong>ДО&nbsp;10 ЛЕТ</strong>Гарантия от&nbsp;пожелтения</div></div>
+<a href="#contacts"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#pin"/></svg> <div><strong>ЧКАЛОВА, 27</strong>Закрытый охраняемый бокс</div></a>
+</div></div>
+</section>
+<section class="wrap block" id="calc">
+<div class="label">01 / Калькулятор</div>
+<h2>Рассчитайте стоимость оклейки</h2>
+<div class="panel">
+<div class="options">
+<h3>Класс автомобиля</h3>
+<div id="classes" class="classes"><button aria-pressed="true">Седан</button><button aria-pressed="false">Кроссовер</button><button aria-pressed="false">Внедорожник<small>класса BMW X7</small></button></div>
+<h3>Пакет защиты</h3>
+<div id="packages">
+<button aria-pressed="true">Зоны риска<small>Бампер, капот, фары, стойки, зеркала</small></button>
+<button aria-pressed="false">Кузов целиком<small>Прозрачный глянцевый полиуретан</small></button>
+<button aria-pressed="false">Смена цвета<small>Цветной матовый полиуретан</small></button>
+</div>
+</div>
+<div class="diagram">
+<div class="legend"><span>В&nbsp;плёнке</span><span>Без&nbsp;защиты</span></div>
+<div class="plans">
+<svg viewBox="0 0 600 270" class="plan current" role="img" aria-label="Седан, вид сверху" aria-hidden="false">
+  <g transform="translate(42 135)" stroke-linejoin="round" stroke-linecap="round">
+    <g data-zone="0"><path d="M1 0Q0 66 25 78L38 44L32 0Z"/><path transform="scale(1 -1)" d="M1 0Q0 66 25 78L38 44L32 0Z"/></g>
+    <g data-zone="1"><path d="M34 0L40 44L81 72L182 76Q158 46 159 0Z"/><path transform="scale(1 -1)" d="M34 0L40 44L81 72L182 76Q158 46 159 0Z"/></g>
+    <g data-zone="2"><path d="M27 77L41 49L79 74L49 82Z"/><path transform="scale(1 -1)" d="M27 77L41 49L79 74L49 82Z"/></g>
+    <g data-zone="3"><path d="M175 87L190 90L268 66L258 60Z"/><path transform="scale(1 -1)" d="M175 87L190 90L268 66L258 60Z"/></g>
+    <g data-zone="4"><path d="M211 81L204 114Q225 116 228 104L229 81Z"/><path transform="scale(1 -1)" d="M211 81L204 114Q225 116 228 104L229 81Z"/></g>
+    <g data-zone="5"><path d="M259 0Q259 34 266 57Q312 65 361 57Q367 32 367 0Z"/><path transform="scale(1 -1)" d="M259 0Q259 34 266 57Q312 65 361 57Q367 32 367 0Z"/></g>
+    <g data-zone="6"><path d="M194 92L304 94V77L261 73ZM307 94L409 93L402 82L350 77H307Z"/><path transform="scale(1 -1)" d="M194 92L304 94V77L261 73ZM307 94L409 93L402 82L350 77H307Z"/></g>
+    <g data-zone="7"><path d="M51 84Q85 100 188 92L177 79L80 75ZM411 93Q473 94 493 81L455 68L406 81Z"/><path transform="scale(1 -1)" d="M51 84Q85 100 188 92L177 79L80 75ZM411 93Q473 94 493 81L455 68L406 81Z"/></g>
+    <g data-zone="8"><path d="M435 0Q435 34 450 63L495 79Q514 65 513 0Z"/><path transform="scale(1 -1)" d="M435 0Q435 34 450 63L495 79Q514 65 513 0Z"/></g>
+    <g class="trim">
+      <g fill="url(#glass0)" stroke="#667687"><path d="M163 0Q162 39 186 76L256 56Q247 26 248 0ZM370 0L365 57L443 63Q430 32 430 0ZM221 81L268 63H298V74L260 70ZM310 64L361 63L400 78L354 74H310Z"/><path transform="scale(1 -1)" d="M163 0Q162 39 186 76L256 56Q247 26 248 0ZM370 0L365 57L443 63Q430 32 430 0ZM221 81L268 63H298V74L260 70ZM310 64L361 63L400 78L354 74H310Z"/></g>
+      <g fill="none" stroke="#d7e5f7" opacity=".46"><path d="M50 0L52 29L97 60L164 69M77 26L149 48M17 0L19 39L25 46M200 91L393 90M266 83H281M370 84H385M458 0L469 56L497 70M498 13L492 55L454 63M271 0V50Q316 56 353 50V0"/><path transform="scale(1 -1)" d="M50 0L52 29L97 60L164 69M77 26L149 48M17 0L19 39L25 46M200 91L393 90M266 83H281M370 84H385M458 0L469 56L497 70M498 13L492 55L454 63M271 0V50Q316 56 353 50V0"/></g>
+      <g fill="#592b25" stroke="#d39175"><path d="M493 79L458 67L497 61L504 69Z"/><path transform="scale(1 -1)" d="M493 79L458 67L497 61L504 69Z"/></g>
+    </g>
+  </g>
+  <defs><linearGradient id="glass0" x2=".28" y2="1"><stop stop-color="#455160"/><stop offset=".43" stop-color="#101721"/><stop offset="1" stop-color="#202730"/></linearGradient></defs>
+</svg>
+<svg viewBox="0 0 600 270" class="plan" role="img" aria-label="Кроссовер, вид сверху" aria-hidden="true">
+  <g transform="translate(43 135)" stroke-linejoin="round" stroke-linecap="round">
+    <g data-zone="0"><path d="M0 0L4 53Q7 71 26 86L40 63L32 0Z"/><path transform="scale(1 -1)" d="M0 0L4 53Q7 71 26 86L40 63L32 0Z"/></g>
+    <g data-zone="1"><path d="M35 0L43 59L89 78L170 79Q154 38 155 0Z"/><path transform="scale(1 -1)" d="M35 0L43 59L89 78L170 79Q154 38 155 0Z"/></g>
+    <g data-zone="2"><path d="M28 86L43 63L87 81L56 90Z"/><path transform="scale(1 -1)" d="M28 86L43 63L87 81L56 90Z"/></g>
+    <g data-zone="3"><path d="M169 89L186 96L242 72L234 66Z"/><path transform="scale(1 -1)" d="M169 89L186 96L242 72L234 66Z"/></g>
+    <g data-zone="4"><path d="M194 88L186 117Q198 124 211 115L215 86Z"/><path transform="scale(1 -1)" d="M194 88L186 117Q198 124 211 115L215 86Z"/></g>
+    <g data-zone="5"><path d="M240 0Q238 40 245 65L402 68Q413 25 410 0Z"/><path transform="scale(1 -1)" d="M240 0Q238 40 245 65L402 68Q413 25 410 0Z"/></g>
+    <g data-zone="6"><path d="M188 97L295 99V82L239 78ZM298 99L394 98L390 82L298 82Z"/><path transform="scale(1 -1)" d="M188 97L295 99V82L239 78ZM298 99L394 98L390 82L298 82Z"/></g>
+    <g data-zone="7"><path d="M45 91Q78 105 130 99L183 98L169 83L88 81ZM397 98Q440 104 483 90L461 73L394 82Z"/><path transform="scale(1 -1)" d="M45 91Q78 105 130 99L183 98L169 83L88 81ZM397 98Q440 104 483 90L461 73L394 82Z"/></g>
+    <g data-zone="8"><path d="M462 0L465 69L486 89Q510 84 510 0Z"/><path transform="scale(1 -1)" d="M462 0L465 69L486 89Q510 84 510 0Z"/></g>
+    <g class="trim">
+      <g fill="url(#glass1)" stroke="#667687"><path d="M159 0Q159 33 175 79L234 64Q227 26 229 0ZM414 0L406 68L459 69L457 0ZM213 85L248 69H288V79L240 75ZM301 70H355L368 79H301ZM364 71L403 71L430 76L378 79Z"/><path transform="scale(1 -1)" d="M159 0Q159 33 175 79L234 64Q227 26 229 0ZM414 0L406 68L459 69L457 0ZM213 85L248 69H288V79L240 75ZM301 70H355L368 79H301ZM364 71L403 71L430 76L378 79Z"/></g>
+      <g fill="none" stroke="#d7e5f7" opacity=".46"><path d="M15 0V50L23 64M51 0L56 47L98 69L157 72M53 88Q90 99 138 94M209 94L391 94M257 88H273M358 88H375M256 0V53H318V0M324 0V53H389V0M474 0V58L499 75M407 94Q443 98 465 90M246 61H406"/><path transform="scale(1 -1)" d="M15 0V50L23 64M51 0L56 47L98 69L157 72M53 88Q90 99 138 94M209 94L391 94M257 88H273M358 88H375M256 0V53H318V0M324 0V53H389V0M474 0V58L499 75M407 94Q443 98 465 90M246 61H406"/></g>
+      <g fill="#592b25" stroke="#d39175"><path d="M477 81L466 68L498 57L498 75Z"/><path transform="scale(1 -1)" d="M477 81L466 68L498 57L498 75Z"/></g>
+    </g>
+  </g>
+  <defs><linearGradient id="glass1" x2=".28" y2="1"><stop stop-color="#455160"/><stop offset=".43" stop-color="#101721"/><stop offset="1" stop-color="#202730"/></linearGradient></defs>
+</svg>
+<svg viewBox="0 0 600 270" class="plan" role="img" aria-label="Внедорожник класса BMW X7, вид сверху" aria-hidden="true">
+  <g transform="translate(14 135)" stroke-linejoin="round" stroke-linecap="round">
+    <g data-zone="0"><path d="M0 0L2 68Q4 86 23 98L38 75L30 0Z"/><path transform="scale(1 -1)" d="M0 0L2 68Q4 86 23 98L38 75L30 0Z"/></g>
+    <g data-zone="1"><path d="M33 0L40 72L93 87H190Q177 51 178 0Z"/><path transform="scale(1 -1)" d="M33 0L40 72L93 87H190Q177 51 178 0Z"/></g>
+    <g data-zone="2"><path d="M24 98L42 76L91 90L67 100Z"/><path transform="scale(1 -1)" d="M24 98L42 76L91 90L67 100Z"/></g>
+    <g data-zone="3"><path d="M190 92L206 103L260 78L249 73Z"/><path transform="scale(1 -1)" d="M190 92L206 103L260 78L249 73Z"/></g>
+    <g data-zone="4"><path d="M219 94L209 127Q224 134 239 122L241 92Z"/><path transform="scale(1 -1)" d="M219 94L209 127Q224 134 239 122L241 92Z"/></g>
+    <g data-zone="5"><path d="M258 0L262 71L478 74L485 0Z"/><path transform="scale(1 -1)" d="M258 0L262 71L478 74L485 0Z"/></g>
+    <g data-zone="6"><path d="M211 104L335 106V88L263 84ZM338 106L431 105L423 89L338 88Z"/><path transform="scale(1 -1)" d="M211 104L335 106V88L263 84ZM338 106L431 105L423 89L338 88Z"/></g>
+    <g data-zone="7"><path d="M51 101Q106 116 161 104L206 105L190 91H96ZM435 105Q484 116 535 101L514 80L427 89Z"/><path transform="scale(1 -1)" d="M51 101Q106 116 161 104L206 105L190 91H96ZM435 105Q484 116 535 101L514 80L427 89Z"/></g>
+    <g data-zone="8"><path d="M517 0L520 79L539 100Q570 98 570 67V0Z"/><path transform="scale(1 -1)" d="M517 0L520 79L539 100Q570 98 570 67V0Z"/></g>
+    <g class="trim">
+      <g fill="url(#glass2)" stroke="#667687"><path d="M182 0Q181 44 194 85L248 69L246 0ZM489 0L483 74L515 76L512 0ZM231 90L265 75L328 76V85L263 81ZM341 77L404 78L413 86L341 85ZM416 78L474 78L495 81L427 86Z"/><path transform="scale(1 -1)" d="M182 0Q181 44 194 85L248 69L246 0ZM489 0L483 74L515 76L512 0ZM231 90L265 75L328 76V85L263 81ZM341 77L404 78L413 86L341 85ZM416 78L474 78L495 81L427 86Z"/></g>
+      <g fill="none" stroke="#d7e5f7" opacity=".46"><path d="M10 0V34L24 42L23 0M11 53H25L28 73L17 84M49 10L63 65L170 80M59 20L160 45M65 100Q106 109 155 100M438 101Q491 111 531 98M220 101H428M295 94H314M387 94H407M270 0V59H337V0M344 0V59H412V0M432 0V54H466V0M269 67H478M533 0V62L555 77M545 0V49M557 0V40"/><path transform="scale(1 -1)" d="M10 0V34L24 42L23 0M11 53H25L28 73L17 84M49 10L63 65L170 80M59 20L160 45M65 100Q106 109 155 100M438 101Q491 111 531 98M220 101H428M295 94H314M387 94H407M270 0V59H337V0M344 0V59H412V0M432 0V54H466V0M269 67H478M533 0V62L555 77M545 0V49M557 0V40"/></g>
+      <g fill="#592b25" stroke="#d39175"><path d="M530 86L526 71L561 60L558 84Z"/><path transform="scale(1 -1)" d="M530 86L526 71L561 60L558 84Z"/></g>
+    </g>
+  </g>
+  <defs><linearGradient id="glass2" x2=".28" y2="1"><stop stop-color="#455160"/><stop offset=".43" stop-color="#101721"/><stop offset="1" stop-color="#202730"/></linearGradient></defs>
+</svg>
+</div>
+<small class="tip">Выберите детали на&nbsp;схеме или&nbsp;в&nbsp;списке</small>
+<div id="zones"></div>
+</div>
+<div class="result">
+<div aria-live="polite"><small>Ориентировочная стоимость</small><output id="cost"></output></div>
+<div><small>Срок в&nbsp;боксе</small><output id="days"></output></div><button class="btn primary" id="save">Зафиксировать расчёт <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button></div>
+</div>
+</section>
+<section class="wrap block" id="services">
+<div class="label">02 / Услуги</div>
+<h2>Что делаем в&nbsp;боксе</h2>
+<div class="bento">
+<article>
+<div class="row"><span class="mono">/ 01</span><button aria-label="Записаться на&nbsp;услугу Антигравийная защита полиуретаном" data-book><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button></div>
+<h3>Антигравийная защита полиуретаном</h3>
+<p>Оклеиваем зоны риска плёнкой 190–210 мкм. Раскраиваем материал на&nbsp;подложке, подворачиваем края без&nbsp;подрезки на&nbsp;лаке. При&nbsp;полной оклейке снимаем ручки и&nbsp;молдинги.</p><strong>от&nbsp;45&nbsp;000&nbsp;₽</strong>
+</article>
+<article>
+<div class="row"><span class="mono">/ 02</span><button aria-label="Записаться на&nbsp;услугу Детейлинг-полировка и&nbsp;керамика" data-book><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button></div>
+<h3>Детейлинг-полировка и&nbsp;керамика</h3>
+<p>Замеряем толщину лака. В&nbsp;два этапа убираем риску и&nbsp;голограммы, наносим керамику и&nbsp;сушим под&nbsp;ИК-лампами.</p><strong>от&nbsp;28&nbsp;000&nbsp;₽</strong>
+</article>
+<article>
+<div class="row"><span class="mono">/ 03</span><button aria-label="Записаться на&nbsp;услугу Глубокая химчистка салона с&nbsp;разбором" data-book><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button></div>
+<h3>Глубокая химчистка салона с&nbsp;разбором</h3>
+<p>Снимаем сиденья, вычищаем ковролин под&nbsp;салазками. Очищаем швы, пластик и&nbsp;обивку, сушим салон.</p><strong>от&nbsp;14&nbsp;000&nbsp;₽</strong>
+</article>
+<article>
+<div class="row"><span class="mono">/ 04</span><button aria-label="Записаться на&nbsp;услугу Ретрофит автосвета и&nbsp;установка линз Bi-LED" data-book><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button></div>
+<h3>Ретрофит автосвета и&nbsp;установка линз Bi-LED</h3>
+<p>Вскрываем фары, очищаем стёкла, ставим модули Bi-LED. Герметизируем корпус и&nbsp;настраиваем светотеневую границу.</p><strong>от&nbsp;15&nbsp;000&nbsp;₽</strong>
+</article>
+<article>
+<div class="row"><span class="mono">/ 05</span><button aria-label="Записаться на&nbsp;услугу Шумо- и&nbsp;виброизоляция кузова" data-book><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button></div>
+<h3>Шумо- и&nbsp;виброизоляция кузова</h3>
+<p>Разбираем обшивку, обезжириваем металл, прикатываем вибродемпфер. Вторым слоем укладываем шумопоглотитель.</p><strong>от&nbsp;35&nbsp;000&nbsp;₽</strong>
+</article></div>
+</section>
+<section class="wrap block" id="cases">
+<div class="label">03 / Портфолио</div>
+<h2>Работы из&nbsp;бокса</h2>
+<div class="projects">
+<article>
+<div class="photo"><img src="assets/images/bmw-x7.jpg" loading="lazy" decoding="async" alt="BMW X7 после коррекции ЛКП"><span>DV / 274</span></div>
+<div class="inside">
+<h3>BMW X7</h3>
+<p>Коррекция ЛКП</p>
+<details open>
+<summary>Состав работ</summary>
+<ul>
+<li>Полировка кузова</li>
+<li>Нанесение керамического покрытия</li>
+</ul><a href="https://t.me/dv_detailing24/274" target="_blank" rel="noopener">Публикация студии <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></a>
+</details></div>
+</article>
+<article>
+<div class="photo"><img src="assets/images/toyota-camry.jpg" loading="lazy" decoding="async" alt="Toyota Camry в&nbsp;матовом полиуретане"><span>DV / 250</span></div>
+<div class="inside">
+<h3>Toyota Camry</h3>
+<p>Матовый полиуретан</p>
+<details >
+<summary>Состав работ</summary>
+<ul>
+<li>Оклейка кузова матовой плёнкой</li>
+<li>Антихром</li>
+<li>Шумоизоляция дверей</li>
+</ul><a href="https://t.me/dv_detailing24/250" target="_blank" rel="noopener">Публикация студии <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></a>
+</details></div>
+</article>
+<article>
+<div class="photo"><img src="assets/images/vw-touareg.jpg" loading="lazy" decoding="async" alt="Передняя часть Volkswagen Touareg после оклейки"><span>DV / 255</span></div>
+<div class="inside">
+<h3>Volkswagen Touareg</h3>
+<p>Защита передней части</p>
+<details >
+<summary>Состав работ</summary>
+<ul>
+<li>Антихром</li>
+<li>Оклейка зон риска</li>
+<li>Бронирование лобового стекла</li>
+</ul><a href="https://t.me/dv_detailing24/255" target="_blank" rel="noopener">Публикация студии <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></a>
+</details></div>
+</article></div>
+</section>
+<section class="wrap block">
+<div class="label">04 / Процесс</div>
+<h2>От&nbsp;осмотра до&nbsp;выдачи</h2>
+<ol>
+<li><span class="mono">01</span>
+<h3>Осмотр</h3>
+<p>Под&nbsp;направленным светом отмечаем сколы и&nbsp;царапины. Толщиномером проверяем каждую панель.</p>
+</li>
+<li><span class="mono">02</span>
+<h3>Подготовка</h3>
+<p>Моем кузов, убираем битум и&nbsp;металлические вкрапления. Продуваем стыки, обезжириваем поверхность.</p>
+</li>
+<li><span class="mono">03</span>
+<h3>Чистый бокс</h3>
+<p>Снимаем мешающие детали, укладываем плёнку с&nbsp;подворотом. После сушки проверяем кромки и&nbsp;собираем кузов.</p>
+</li>
+<li><span class="mono">04</span>
+<h3>Фотоотчёт</h3>
+<p>Присылаем в&nbsp;мессенджер фотографии каждого этапа. При&nbsp;выдаче показываем стыки и&nbsp;объясняем, как мыть кузов.</p>
+</li>
+</ol>
+</section>
+<footer id="contacts">
+<div class="wrap block">
+<div class="label">05 / Контакты</div>
+<h2><a href="tel:+79339998855">+7 (933) 999-88-55</a></h2>
+<div class="contact">
+<div>
+<h3>Красноярск, ул. Чкалова, 27</h3>
+<p>Микрорайон Николаевка</p><a class="map" href="https://yandex.ru/maps/?text=Красноярск%20Чкалова%2027" target="_blank" rel="noopener">Открыть на&nbsp;карте <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></a></div>
+<div class="mono">Пн–Пт 10:00–19:00<br>Сб 10:00–17:00</div>
+<button class="btn primary" data-book>Записаться в&nbsp;бокс <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button></div>
+<div class="social"><a href="https://vk.com/dv_detailing24">ВКонтакте</a><a href="https://t.me/dv_detailing24">Telegram</a><a href="https://wa.me/79339998855">WhatsApp</a><button data-max>MAX</button></div>
+<div class="bottom"><a class="brand" href="#top">DV DETAILING</a><a href="#top">Наверх ↑</a></div></div>
+</footer>
+</main>
+<dialog aria-labelledby="modal-title">
+<button class="close" aria-label="Закрыть">×</button>
+<div class="label">DV DETAILING</div>
+<h3 id="modal-title">Запись в&nbsp;бокс</h3>
+<label>Автомобиль и&nbsp;пожелания<input maxlength="120" placeholder="Марка, модель, удобный день"></label>
+<textarea aria-label="Сообщение для&nbsp;мастера" readonly rows="6"></textarea>
+<button id="copy" class="btn">Скопировать сообщение</button>
+<p id="hint" role="status"></p>
+<div class="social"><a id="wa" href="https://wa.me/79339998855">WhatsApp <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></a><a href="https://t.me/dv_detailing24">Telegram <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></a><button data-max>MAX <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><use href="#arrow"/></svg></button><a href="tel:+79339998855">Позвонить</a></div>
+</dialog>
+</body></html>
